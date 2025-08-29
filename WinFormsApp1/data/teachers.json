@@ -1,0 +1,50 @@
+[
+  {
+    "Department": "Computer",
+    "tid": "CST-001",
+    "Course": "PF",
+    "RegDate": "09/05/2023",
+    "Salary": 200000,
+    "Fname": "Usman",
+    "Lname": "Azhar",
+    "Gender": "Male",
+    "ContactNo": "0300-xxxxx",
+    "Qualification": "Masters",
+    "BloodGroup": null,
+    "Address": "somewhere",
+    "UserName": "CST-001",
+    "Password": "CST-001"
+  },
+  {
+    "Department": "Computer",
+    "tid": "CST-002",
+    "Course": "DLD",
+    "RegDate": "13/05/2023",
+    "Salary": 2332,
+    "Fname": "Muhammad",
+    "Lname": "Hassan",
+    "Gender": "Male",
+    "ContactNo": "hhassan",
+    "Qualification": "Bacherlors",
+    "BloodGroup": "",
+    "Address": "hassan",
+    "UserName": "CST-002",
+    "Password": "CST-002"
+  },
+  {
+    "Department": "Social Sciences",
+    "tid": "SST-001",
+    "Course": "ENG",
+    "RegDate": "14/05/2023",
+    "Salary": 100000,
+    "Fname": "Khalid",
+    "Lname": "Mehmood",
+    "Gender": "Male",
+    "ContactNo": "03003000",
+    "Qualification": "Bacherlors",
+    "BloodGroup": "",
+    "Address": "faisalabad",
+    "UserName": "SST-001",
+    "Password": "SST-001"
+  }
+]

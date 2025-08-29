@@ -1,0 +1,122 @@
+[
+  {
+    "RollNo": "CS-0001",
+    "Gpa": 0.0,
+    "Section": "",
+    "Department": "Computer",
+    "Course": [
+      {
+        "marks": {
+          "Quiz": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Assignment": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Mid": [
+            0.0,
+            0.0
+          ],
+          "final": 0.0,
+          "TotQuiz": 0,
+          "TotAssignment": 0
+        },
+        "attendance": [
+          {
+            "Date": "11/05/2023",
+            "Status": true
+          },
+          {
+            "Date": "09/05/2023",
+            "Status": true
+          }
+        ],
+        "CourseName": "DLD",
+        "Grade": "I",
+        "TeacherId": null
+      },
+      {
+        "marks": {
+          "Quiz": [
+            10.0,
+            10.0,
+            0.0,
+            0.0
+          ],
+          "Assignment": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Mid": [
+            0.0,
+            0.0
+          ],
+          "final": 0.0,
+          "TotQuiz": 0,
+          "TotAssignment": 0
+        },
+        "attendance": [
+          {
+            "Date": "11/05/2023",
+            "Status": true
+          },
+          {
+            "Date": "09/05/2023",
+            "Status": true
+          },
+          {
+            "Date": "12/05/2023",
+            "Status": true
+          }
+        ],
+        "CourseName": "PF",
+        "Grade": "A",
+        "TeacherId": null
+      }
+    ],
+    "FeeStatus": true,
+    "RegDate": "09/05/2023",
+    "Fname": "Muhammad",
+    "Lname": "Hassan",
+    "Gender": "Male",
+    "ContactNo": "03236682688",
+    "Qualification": "Intermediate",
+    "BloodGroup": "A+",
+    "Address": "30D",
+    "UserName": "CS-0001",
+    "Password": "CS-0001"
+  },
+  {
+    "RollNo": "CS-0002",
+    "Gpa": 0.0,
+    "Section": "",
+    "Department": "Computer",
+    "Course": [
+    ],
+    "FeeStatus": false,
+    "RegDate": "11/05/2023",
+    "Fname": "Ahmad",
+    "Lname": "Raza",
+    "Gender": "Male",
+    "ContactNo": "Raza",
+    "Qualification": "Intermediate",
+    "BloodGroup": "A+",
+    "Address": "Raza",
+    "UserName": "CS-0002",
+    "Password": "CS-0002"
+  }
+]
